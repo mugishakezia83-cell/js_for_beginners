@@ -8,7 +8,7 @@
 ## Completed Exercises
 
 **Part A – String Methods**
-- A1, A2, 
+- A1, A2
 
 **Part B – Conditional Statements**
 - B1
